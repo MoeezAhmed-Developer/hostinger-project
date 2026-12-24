@@ -10,7 +10,8 @@ app.get("/", (req, res) => {
 });
 
 app.get("/api", (req, res) => {
-  res.send("api");
+  //   res.send("api");
+  res.sendFile(path.resolve("../frontend", "index.html"));
 });
 
 app.listen(3100);
