@@ -6,9 +6,9 @@ const app = express();
 app.use(express.static(path.resolve("../frontend")));
 
 app.get("/", (req, res) => {
-  res.json({ api: "hello", status: "ok" });
+  //   res.json({ api: "hello", status: "ok" });
   //   res.send("Home page");
-  //   res.sendFile(path.resolve("../frontend", "index.html"));
+  res.sendFile(path.resolve("../frontend", "index.html"));
 });
 
 app.get("/api", (req, res) => {
